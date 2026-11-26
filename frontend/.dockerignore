@@ -1,0 +1,13 @@
+node_modules
+.nuxt
+.output
+dist
+.env
+
+.env.*
+.cache
+
+.venv
+youtube-cookies.txt
+cookies.txt
+*.log

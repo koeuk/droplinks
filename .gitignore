@@ -1,0 +1,36 @@
+# ── Python / backend ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv
+venv/
+*.egg-info/
+
+# Local secrets & config
+.env
+.env.local
+.env.*
+!.env.example
+!.env.*.example
+youtube-cookies.txt
+cookies.txt
+
+# ── App data (not source) ─────────────────────────────────────────
+# Downloaded/processed media files
+backend/media/
+# Local SQLite database
+*.db
+*.sqlite3
+
+# ── Node / frontend ───────────────────────────────────────────────
+node_modules
+.nuxt/
+.output/
+dist/
+.nitro/
+.cache/
+
+# ── Editor / OS / stray artifacts ─────────────────────────────────
+*.root-bak/
+.DS_Store
+Thumbs.db
+*.log

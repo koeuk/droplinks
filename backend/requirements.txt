@@ -1,0 +1,15 @@
+fastapi>=0.121
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0
+pydantic[email]>=2.7
+pydantic-settings>=2.3
+httpx>=0.27
+passlib>=1.7
+PyJWT>=2.8
+psycopg2-binary>=2.9
+PyMySQL>=1.1
+# curl-cffi enables browser impersonation, required by TikTok
+yt-dlp[default,curl-cffi]>=2026.1
+python-multipart>=0.0.9
+# background removal (u2net/isnet ONNX models, downloaded on first use)
+rembg[cpu]>=2.0.77
